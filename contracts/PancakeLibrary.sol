@@ -21,7 +21,7 @@ library PancakeLibrary {
                 hex'ff',
                 factory,
                 keccak256(abi.encodePacked(token0, token1)),
-                hex'2da7359d55c370da19e9663f5f7211730bb94edabf392c6e9f17d33644b15b1e' // init code hash
+                hex'cc306a82c12e77386242c12554a4944f6f63c66dd39d177c672b0b60882ccec8' // init code hash
             )))));
     }
 
